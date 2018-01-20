@@ -13,32 +13,17 @@ The config file allows you to set client or server specific settings while you a
 >#### **Felling Durability Cost**
 > Controls how much damage is done to the axe per log when the enchantment topples a tree.
 
+>#### **Include Leaves**
+> Determines whether or not leaves should be included when the enchantment cuts down a tree. 
 
->#### **Felling Durability Cost**
-> Controls how much damage is done to the axe per log when the enchantment topples a tree.
+>#### **Leaf Cost Multiplier**
+> Controls the amount of damage that cutting leaves causes to your axe in relation to the value set for logs. The max (200%) is double durability damage compared to normal logs, with 0% being no damage.
 
+>#### **Maximum Blocks To Break**
+> Puts a limit on the number of blocks to break. 0 for no limit.
 
->#### **Felling Durability Cost**
-> Controls how much damage is done to the axe per log when the enchantment topples a tree.
-
-
-            # Determines whether or not leaves should be included when the enchantment cuts down a tree. Convenient however can cause Stack Overflow errors in jungles.
-            B:"Include Leaves"=false
-
-            # Controls the amount of damage that cutting leaves causes to your axe in relation to the value set for logs. The max (200%) is double durability damage compared to normal logs, with 0% being no damage.
-            # Min: 0
-            # Max: 200
-            I:"Leaf Cost Multiplier"=100
-
-            # Puts a limit on the number of blocks to break. 0 for no limit.
-            # Min: 0
-            # Max: 2147483647
-            I:"Maximum Blocks To Break"=0
-
-            # Controls how rare the enchantment is (with 100% being as the mod was intended). It is recommended to keep it between 80% and 120%, and more statistics can be found on the wiki.
-            # Min: 0
-            # Max: 200
-            I:"Rarity (%)"=100
+>#### **Rarity (%)**
+> Controls how rare the enchantment is (with 100% being as the mod was intended). It is recommended to keep it between 80% and 120%.
 
 ### Example Config
 
